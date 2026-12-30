@@ -1,72 +1,49 @@
 # Thiago Pedro Padilha
 
-Automation & Data-focused Developer, atuando com **automação de processos (RPA)**, **integração de sistemas** e **pipelines de dados** utilizando **Python**.
+**Python Developer | Backend & Automation Engineering**
 
-Atualmente trabalho como **Desenvolvedor RPA no Sicoob Vale do Vinho**, desenvolvendo automações em ambiente produtivo, com foco em eficiência operacional, coleta de dados e integração entre sistemas.
+I develop production automations, system integrations and data pipelines with Python, with a focus on reliability, maintainability and business processes.
 
----
+I'm currently an IT Analyst working as an RPA Developer at **Sicoob Vale do Vinho**. I also develop backend applications with FastAPI and C#/.NET through academic and personal projects.
 
-## Objetivo
+[LinkedIn](https://www.linkedin.com/in/thiago-pedro-padilha/) · [Email](mailto:thiago.pedro.padilha@gmail.com)
 
-Atuar como **Automation Engineer / Python Developer**, desenvolvendo soluções robustas de automação, integração e processamento de dados em escala.
+## Professional experience
 
----
+- Developed **25+ Python automations** for reporting, system integrations, ETL and business workflows used across multiple departments.
+- Led the development of automations during the migration from legacy UiPath-based workflows to Python, contributing to the design of the new architecture and reducing reliance on licensed automation tools.
+- Work with Apache Airflow, Prefect and n8n to orchestrate and automate workflows.
+- Maintain and monitor production automations, implement automated tests and troubleshoot execution failures.
+- Provide technical guidance to other developers and collaborate on automation development and maintenance.
 
-## Stack
+## Technical skills
 
-### Automação & Dados
+| Area | Technologies |
+| --- | --- |
+| **Python & automation** | Python, Pydantic, HTTPX, Playwright, PyAutoGUI, pywinauto |
+| **Workflow orchestration** | Apache Airflow, Prefect, n8n |
+| **Data & integration** | ETL, REST API integration, SQL, PostgreSQL, MySQL |
+| **Backend development** | FastAPI, SQLAlchemy, C#, ASP.NET Core, Entity Framework Core |
+| **Development & tooling** | Git, GitLab, Docker, uv, pytest |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![RPA](https://img.shields.io/badge/RPA-Automation-6A5ACD?style=flat)
-![ETL](https://img.shields.io/badge/ETL-Data%20Pipelines-2F80ED?style=flat)
+## Featured projects
 
-### Web Automation & Scraping
+### [Mystogan ERP](https://github.com/iThiago8/MystoganERP)
+Academic team project: an ERP system with a Python backend, REST API, business logic, role-based access control and automated tests.
 
-![Playwright](https://img.shields.io/badge/Playwright-Automation-45ba4b?style=flat)
-![Web Scraping](https://img.shields.io/badge/Web%20Scraping-Data%20Extraction-4CAF50?style=flat)
+**Stack:** FastAPI · SQLAlchemy · PostgreSQL · Docker Compose · pytest
 
-### Banco de Dados
+### [URL Shortener API](https://github.com/iThiago8/url-shortener)
+REST API for URL shortening and click tracking, built as a practical study of Clean Architecture, DDD and CQRS.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
+**Stack:** C# · ASP.NET Core · Entity Framework Core · PostgreSQL
 
-### Ferramentas & Integração
+### [OrmAirways](https://github.com/iThiago8/orm-airways)
+Academic airline management system focused on relational data modeling, reservations, authentication and authorization.
 
-![APIs](https://img.shields.io/badge/APIs-REST%20%7C%20WebServices-2F80ED?style=flat)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?style=flat)
+**Stack:** C# · ASP.NET Core · Entity Framework Core · SQL Server
 
----
+## Education
 
-## Experiência
-
-**Sicoob Vale do Vinho**
-
-Analista de TI *(2025 – Atual)*
-
-Assistente de TI *(2024 – 2025)*
-
-Estagiário de TI *(2023 – 2024)*
-
-* Desenvolvimento de automações de processos (RPA) com Python, n8n e Playwright
-* Implementação de pipelines de coleta e processamento de dados (ETL)
-* Extração automatizada de dados em sistemas internos (scraping autenticado e relatórios)
-* Integração de sistemas via APIs e Web Services
-* Modelagem e manipulação de bancos de dados relacionais
-* Automação e otimização de processos operacionais
-
----
-
-## Formação
-
-**Ciência da Computação** — UNOESC *(2023 – 2027)*
-
-**Programador de Sistemas da Informação** — SENAI *(2023)*
-
----
-
-## Contato
-
-* Email: **[thiago.pedro.padilha@gmail.com](mailto:thiago.pedro.padilha@gmail.com)**
-* LinkedIn: https://www.linkedin.com/in/thiago-pedro-padilha/
-* GitHub: https://github.com/iThiago8
+- **B.Sc. in Computer Science** — UNOESC (2023–2027, expected)
+- **Information Systems Programming** — SENAI (2023)
